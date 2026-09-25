@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.skgxx.cn/sitemap.xml
